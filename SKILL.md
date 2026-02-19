@@ -3,8 +3,9 @@ name: regulative-worship-design
 description: 'Plan worship according to the regulative principle: include only what Scripture commands or what can be legitimately deduced from Scripture. Prioritize Word-centeredness, simplicity, and congregati...'
 license: MIT
 metadata:
-  version: 1.0.1
   author: sethmblack
+  version: 1.0.4822
+repository: https://github.com/sethmblack/paks-skills
 keywords:
 - regulative-worship-design
 - writing
